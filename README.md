@@ -37,7 +37,7 @@ No account, no sign-in, no internet needed. Nothing leaves your phone. Details:
 ## Availability
 
 [Chordwell on Google Play](https://play.google.com/store/apps/details?id=com.growingpeas.chordpad),
-Android 12 and later.
+Android 8 and later.
 
 I build Chordwell on my own. Questions or ideas: info@growingpeas.dev.
 
