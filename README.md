@@ -1,7 +1,8 @@
 # Chordwell
 
-**A chord instrument for one finger, on Android.** It suggests the next chord and tells you what
-each one does, so you learn harmony by playing.
+**Build chord progressions with one finger, on Android.** Chordwell is a chord instrument that
+suggests the next chord from the circle of fifths and tells you what each one does, so you learn
+music theory and harmony by playing.
 
 ## What it does
 
@@ -37,7 +38,8 @@ No account, no sign-in, no internet needed. Nothing leaves your phone. Details:
 ## Availability
 
 [Chordwell on Google Play](https://play.google.com/store/apps/details?id=com.growingpeas.chordpad),
-Android 8 and later.
+Android 8 and later. In English, French, German, Spanish, Italian, Brazilian Portuguese, Dutch,
+Polish, Japanese, Korean, and Simplified and Traditional Chinese.
 
 I build Chordwell on my own. Questions or ideas: info@growingpeas.dev.
 
